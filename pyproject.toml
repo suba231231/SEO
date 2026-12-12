@@ -1,0 +1,15 @@
+[project]
+name = "seo-intelligence-engine"
+version = "0.1.0"
+description = "AI-Powered SEO Intelligence and Content Optimization Engine"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+addopts = "-ra"
+
+[tool.coverage.run]
+source = ["backend/app"]
+omit = ["backend/tests/*"]

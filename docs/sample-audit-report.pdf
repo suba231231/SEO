@@ -1,0 +1,50 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1862 >> stream
+BT
+/F1 11 Tf
+50 760 Td
+14 TL
+(SEO Intelligence Report: Acme Cloud Security Demo) Tj
+T* (Site Health Score: 84.6/100) Tj
+T* (Issues: 11 | Keywords: 0 | Gaps: 15 | Recommendations: 7) Tj
+T* (Disclaimer: Competitor gap analysis measures on-site content coverage, not search rankings.) Tj
+T* () Tj
+T* (Top Technical Issues:) Tj
+T* (- [High 72.2] META_DESC_MISSING: Missing meta description \(open\)) Tj
+T* (- [High 65.15] IMAGE_MISSING_ALT: Images missing alt text \(open\)) Tj
+T* (- [High 63.4] THIN_CONTENT: Thin content \(< 250 words\) \(open\)) Tj
+T* (- [High 58.35] BROKEN_INTERNAL_LINK: Broken internal pages or links \(4xx/5xx\) \(open\)) Tj
+T* (- [Medium 53.13] TITLE_TOO_SHORT: Title shorter than guideline \(20 chars\) \(open\)) Tj
+T* (- [Medium 52.8] ACCIDENTAL_NOINDEX: Pages marked noindex \(open\)) Tj
+T* (- [Medium 49.87] H1_MULTIPLE: Multiple H1 headings on page \(open\)) Tj
+T* (- [Medium 49.24] REDIRECT_CHAIN_OR_LOOP: Internal URLs resolving through redirects \(open\)) Tj
+T* (- [Medium 47.82] ORPHAN_PAGE: Orphan pages with zero incoming internal links \(open\)) Tj
+T* (- [Medium 41.3] H1_MISSING: Missing H1 heading \(open\)) Tj
+T* (- [Medium 36.47] HEADING_SKIPPED_LEVEL: Skipped heading hierarchy level \(open\)) Tj
+T* () Tj
+T* (Top Content Recommendations:) Tj
+T* (- [High 56.61] new_page: Automating Evidence Collection \(commercial\)) Tj
+T* (- [High 55.98] new_page: Best Cspm Tools Comparison \(commercial\)) Tj
+T* (- [Medium 54.28] new_page: Evaluation Criteria \(commercial\)) Tj
+T* (- [Medium 39.99] new_page: Kubernetes Runtime Security Guide \(informational\)) Tj
+T* (- [Medium 38.29] new_page: Why Runtime Threat Detection Matters \(informational\)) Tj
+T* (- [Medium 35.63] improve_existing: Cloud Compliance Guide \(informational\)) Tj
+T* (- [Medium 35.63] improve_existing: Orphan Guide On Cloud Compliance \(informational\)) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002155 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2225
+%%EOF
